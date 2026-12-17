@@ -2,15 +2,32 @@
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.GroupBox gbDeveloper;
+        private System.Windows.Forms.Label lblDevName;
+        private System.Windows.Forms.TextBox txtDevName;
+        private System.Windows.Forms.Label lblProject;
+        private System.Windows.Forms.ComboBox cmbProject;
+        private System.Windows.Forms.Label lblStatus;
+        private System.Windows.Forms.ComboBox cmbStatus;
+
+        private System.Windows.Forms.GroupBox gbKinerja;
+        private System.Windows.Forms.Label lblFeatures;
+        private System.Windows.Forms.TextBox txtFeatures;
+        private System.Windows.Forms.Label lblBugs;
+        private System.Windows.Forms.TextBox txtBugs;
+
+        private System.Windows.Forms.Button btnInsert;
+        private System.Windows.Forms.Button btnUpdate;
+        private System.Windows.Forms.Button btnDelete;
+
+        private System.Windows.Forms.Label lblPerforma;
+        private System.Windows.Forms.DataGridView dgvPerforma;
+        private System.Windows.Forms.Label lblProyek;
+        private System.Windows.Forms.DataGridView dgvProyek;
+
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -20,244 +37,192 @@
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            label1 = new Label();
-            label2 = new Label();
-            groupBox1 = new GroupBox();
-            label3 = new Label();
-            label4 = new Label();
-            label5 = new Label();
-            groupBox2 = new GroupBox();
-            label6 = new Label();
-            label7 = new Label();
-            comboBox1 = new ComboBox();
-            comboBox2 = new ComboBox();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            groupBox3 = new GroupBox();
-            groupBox1.SuspendLayout();
-            groupBox2.SuspendLayout();
-            SuspendLayout();
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(116, 22);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(173, 23);
-            textBox1.TabIndex = 0;
-            textBox1.TextChanged += textBox1_TextChanged;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(105, 35);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(173, 23);
-            textBox2.TabIndex = 1;
-            // 
-            // textBox3
-            // 
-            textBox3.Location = new Point(105, 72);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(173, 23);
-            textBox3.TabIndex = 2;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(418, 9);
-            label1.Name = "label1";
-            label1.Size = new Size(38, 15);
-            label1.TabIndex = 3;
-            label1.Text = "label1";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(418, 46);
-            label2.Name = "label2";
-            label2.Size = new Size(38, 15);
-            label2.TabIndex = 4;
-            label2.Text = "label2";
-            // 
-            // groupBox1
-            // 
-            groupBox1.Controls.Add(comboBox2);
-            groupBox1.Controls.Add(comboBox1);
-            groupBox1.Controls.Add(label5);
-            groupBox1.Controls.Add(label4);
-            groupBox1.Controls.Add(label3);
-            groupBox1.Controls.Add(textBox1);
-            groupBox1.Location = new Point(51, 77);
-            groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(663, 143);
-            groupBox1.TabIndex = 5;
-            groupBox1.TabStop = false;
-            groupBox1.Text = "Developer Data";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(10, 28);
-            label3.Name = "label3";
-            label3.Size = new Size(101, 15);
-            label3.TabIndex = 1;
-            label3.Text = "Developer Name :";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(10, 60);
-            label4.Name = "label4";
-            label4.Size = new Size(81, 15);
-            label4.TabIndex = 2;
-            label4.Text = "Select Project:";
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Location = new Point(10, 95);
-            label5.Name = "label5";
-            label5.Size = new Size(94, 15);
-            label5.TabIndex = 3;
-            label5.Text = "Contract Status: ";
-            // 
-            // groupBox2
-            // 
-            groupBox2.Controls.Add(label7);
-            groupBox2.Controls.Add(label6);
-            groupBox2.Controls.Add(textBox2);
-            groupBox2.Controls.Add(textBox3);
-            groupBox2.Location = new Point(51, 245);
-            groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(663, 101);
-            groupBox2.TabIndex = 6;
-            groupBox2.TabStop = false;
-            groupBox2.Text = "PERFORMANCE DATA";
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(14, 38);
-            label6.Name = "label6";
-            label6.Size = new Size(85, 15);
-            label6.TabIndex = 0;
-            label6.Text = "Features Done:";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Location = new Point(14, 79);
-            label7.Name = "label7";
-            label7.Size = new Size(67, 15);
-            label7.TabIndex = 1;
-            label7.Text = "Bug Count:";
-            // 
-            // comboBox1
-            // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(115, 60);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(174, 23);
-            comboBox1.TabIndex = 4;
-            // 
-            // comboBox2
-            // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(116, 98);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(173, 23);
-            comboBox2.TabIndex = 5;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(51, 387);
-            button1.Name = "button1";
-            button1.Size = new Size(136, 23);
-            button1.TabIndex = 7;
-            button1.Text = "INSERT";
-            button1.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            button2.Location = new Point(291, 387);
-            button2.Name = "button2";
-            button2.Size = new Size(179, 23);
-            button2.TabIndex = 8;
-            button2.Text = "UPDATE ";
-            button2.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            button3.Location = new Point(555, 387);
-            button3.Name = "button3";
-            button3.Size = new Size(159, 23);
-            button3.TabIndex = 9;
-            button3.Text = "DELETE";
-            button3.UseVisualStyleBackColor = true;
-            // 
-            // groupBox3
-            // 
-            groupBox3.Location = new Point(52, 448);
-            groupBox3.Name = "groupBox3";
-            groupBox3.Size = new Size(662, 100);
-            groupBox3.TabIndex = 10;
-            groupBox3.TabStop = false;
-            groupBox3.Text = "TEAM PERFORMANCE LIST";
-            groupBox3.Enter += groupBox3_Enter;
-            // 
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.gbDeveloper = new System.Windows.Forms.GroupBox();
+            this.lblDevName = new System.Windows.Forms.Label();
+            this.txtDevName = new System.Windows.Forms.TextBox();
+            this.lblProject = new System.Windows.Forms.Label();
+            this.cmbProject = new System.Windows.Forms.ComboBox();
+            this.lblStatus = new System.Windows.Forms.Label();
+            this.cmbStatus = new System.Windows.Forms.ComboBox();
+            this.gbKinerja = new System.Windows.Forms.GroupBox();
+            this.lblFeatures = new System.Windows.Forms.Label();
+            this.txtFeatures = new System.Windows.Forms.TextBox();
+            this.lblBugs = new System.Windows.Forms.Label();
+            this.txtBugs = new System.Windows.Forms.TextBox();
+            this.btnInsert = new System.Windows.Forms.Button();
+            this.btnUpdate = new System.Windows.Forms.Button();
+            this.btnDelete = new System.Windows.Forms.Button();
+            this.lblPerforma = new System.Windows.Forms.Label();
+            this.dgvPerforma = new System.Windows.Forms.DataGridView();
+            this.lblProyek = new System.Windows.Forms.Label();
+            this.dgvProyek = new System.Windows.Forms.DataGridView();
+            this.gbDeveloper.SuspendLayout();
+            this.gbKinerja.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPerforma)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvProyek)).BeginInit();
+            this.SuspendLayout();
+
+            // lblTitle
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.Location = new System.Drawing.Point(20, 15);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(350, 25);
+            this.lblTitle.Text = "Developer Team Performance Tracker";
+
+            // gbDeveloper
+            this.gbDeveloper.Controls.Add(this.cmbStatus);
+            this.gbDeveloper.Controls.Add(this.lblStatus);
+            this.gbDeveloper.Controls.Add(this.cmbProject);
+            this.gbDeveloper.Controls.Add(this.lblProject);
+            this.gbDeveloper.Controls.Add(this.txtDevName);
+            this.gbDeveloper.Controls.Add(this.lblDevName);
+            this.gbDeveloper.Location = new System.Drawing.Point(20, 55);
+            this.gbDeveloper.Name = "gbDeveloper";
+            this.gbDeveloper.Size = new System.Drawing.Size(360, 125);
+            this.gbDeveloper.TabIndex = 0;
+            this.gbDeveloper.TabStop = false;
+            this.gbDeveloper.Text = "DEVELOPER DATA";
+
+            this.lblDevName.AutoSize = true;
+            this.lblDevName.Location = new System.Drawing.Point(15, 30);
+            this.lblDevName.Text = "Developer Name";
+
+            this.txtDevName.Location = new System.Drawing.Point(135, 27);
+            this.txtDevName.Name = "txtDevName";
+            this.txtDevName.Size = new System.Drawing.Size(205, 23);
+
+            this.lblProject.AutoSize = true;
+            this.lblProject.Location = new System.Drawing.Point(15, 60);
+            this.lblProject.Text = "Select Project";
+
+            this.cmbProject.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbProject.FormattingEnabled = true;
+            this.cmbProject.Location = new System.Drawing.Point(135, 57);
+            this.cmbProject.Name = "cmbProject";
+            this.cmbProject.Size = new System.Drawing.Size(205, 23);
+
+            this.lblStatus.AutoSize = true;
+            this.lblStatus.Location = new System.Drawing.Point(15, 90);
+            this.lblStatus.Text = "Contract Status";
+
+            this.cmbStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbStatus.FormattingEnabled = true;
+            this.cmbStatus.Location = new System.Drawing.Point(135, 87);
+            this.cmbStatus.Name = "cmbStatus";
+            this.cmbStatus.Size = new System.Drawing.Size(205, 23);
+
+            // gbKinerja
+            this.gbKinerja.Controls.Add(this.txtBugs);
+            this.gbKinerja.Controls.Add(this.lblBugs);
+            this.gbKinerja.Controls.Add(this.txtFeatures);
+            this.gbKinerja.Controls.Add(this.lblFeatures);
+            this.gbKinerja.Location = new System.Drawing.Point(400, 55);
+            this.gbKinerja.Name = "gbKinerja";
+            this.gbKinerja.Size = new System.Drawing.Size(340, 125);
+            this.gbKinerja.TabIndex = 1;
+            this.gbKinerja.TabStop = false;
+            this.gbKinerja.Text = "PERFORMANCE DATA";
+
+            this.lblFeatures.AutoSize = true;
+            this.lblFeatures.Location = new System.Drawing.Point(15, 35);
+            this.lblFeatures.Text = "Features Done";
+
+            this.txtFeatures.Location = new System.Drawing.Point(125, 32);
+            this.txtFeatures.Name = "txtFeatures";
+            this.txtFeatures.Size = new System.Drawing.Size(195, 23);
+
+            this.lblBugs.AutoSize = true;
+            this.lblBugs.Location = new System.Drawing.Point(15, 70);
+            this.lblBugs.Text = "Bug Count";
+
+            this.txtBugs.Location = new System.Drawing.Point(125, 67);
+            this.txtBugs.Name = "txtBugs";
+            this.txtBugs.Size = new System.Drawing.Size(195, 23);
+
+            // Buttons
+            this.btnInsert.Location = new System.Drawing.Point(20, 195);
+            this.btnInsert.Name = "btnInsert";
+            this.btnInsert.Size = new System.Drawing.Size(110, 32);
+            this.btnInsert.Text = "INSERT";
+            this.btnInsert.UseVisualStyleBackColor = true;
+            this.btnInsert.Click += new System.EventHandler(this.btnInsert_Click);
+
+            this.btnUpdate.Location = new System.Drawing.Point(145, 195);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(110, 32);
+            this.btnUpdate.Text = "UPDATE";
+            this.btnUpdate.UseVisualStyleBackColor = true;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
+
+            this.btnDelete.Location = new System.Drawing.Point(270, 195);
+            this.btnDelete.Name = "btnDelete";
+            this.btnDelete.Size = new System.Drawing.Size(110, 32);
+            this.btnDelete.Text = "DELETE";
+            this.btnDelete.UseVisualStyleBackColor = true;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
+
+            // dgvPerforma
+            this.lblPerforma.AutoSize = true;
+            this.lblPerforma.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblPerforma.Location = new System.Drawing.Point(20, 240);
+            this.lblPerforma.Text = "TEAM PERFORMANCE LIST";
+
+            this.dgvPerforma.AllowUserToAddRows = false;
+            this.dgvPerforma.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvPerforma.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvPerforma.Location = new System.Drawing.Point(20, 260);
+            this.dgvPerforma.Name = "dgvPerforma";
+            this.dgvPerforma.ReadOnly = true;
+            this.dgvPerforma.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvPerforma.Size = new System.Drawing.Size(720, 175);
+            this.dgvPerforma.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvPerforma_CellClick);
+
+            // dgvProyek
+            this.lblProyek.AutoSize = true;
+            this.lblProyek.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblProyek.Location = new System.Drawing.Point(20, 448);
+            this.lblProyek.Text = "PROJECT LIST";
+
+            this.dgvProyek.AllowUserToAddRows = false;
+            this.dgvProyek.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvProyek.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvProyek.Location = new System.Drawing.Point(20, 468);
+            this.dgvProyek.Name = "dgvProyek";
+            this.dgvProyek.ReadOnly = true;
+            this.dgvProyek.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvProyek.Size = new System.Drawing.Size(720, 145);
+
             // Form1
-            // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 577);
-            Controls.Add(groupBox3);
-            Controls.Add(button3);
-            Controls.Add(button2);
-            Controls.Add(button1);
-            Controls.Add(groupBox2);
-            Controls.Add(groupBox1);
-            Controls.Add(label2);
-            Controls.Add(label1);
-            Name = "Form1";
-            Text = "Form1";
-            groupBox1.ResumeLayout(false);
-            groupBox1.PerformLayout();
-            groupBox2.ResumeLayout(false);
-            groupBox2.PerformLayout();
-            ResumeLayout(false);
-            PerformLayout();
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(760, 630);
+            this.Controls.Add(this.dgvProyek);
+            this.Controls.Add(this.lblProyek);
+            this.Controls.Add(this.dgvPerforma);
+            this.Controls.Add(this.lblPerforma);
+            this.Controls.Add(this.btnDelete);
+            this.Controls.Add(this.btnUpdate);
+            this.Controls.Add(this.btnInsert);
+            this.Controls.Add(this.gbKinerja);
+            this.Controls.Add(this.gbDeveloper);
+            this.Controls.Add(this.lblTitle);
+            this.Name = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Developer Team Performance Tracker";
+            this.Load += new System.EventHandler(this.Form1_Load);
+
+            this.gbDeveloper.ResumeLayout(false);
+            this.gbDeveloper.PerformLayout();
+            this.gbKinerja.ResumeLayout(false);
+            this.gbKinerja.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPerforma)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvProyek)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
         }
-
-        #endregion
-
-        private TextBox textBox1;
-        private TextBox textBox2;
-        private TextBox textBox3;
-        private Label label1;
-        private Label label2;
-        private GroupBox groupBox1;
-        private Label label5;
-        private Label label4;
-        private Label label3;
-        private GroupBox groupBox2;
-        private Label label7;
-        private Label label6;
-        private ComboBox comboBox2;
-        private ComboBox comboBox1;
-        private Button button1;
-        private Button button2;
-        private Button button3;
-        private GroupBox groupBox3;
     }
 }

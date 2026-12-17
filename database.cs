@@ -7,7 +7,7 @@ namespace ResponsiJunproAL
 {
     public class Database
     {
-        private readonly string _connString = "Host=localhost;Port=5432;Username=postgres;Password=informatika;Database=responsi_536741";
+        private readonly string _connString = "Host=localhost;Port=5432;Username=user_responsi;Password=usti;Database=responsi_536741";
 
         public List<Project> GetProjects()
         {
